@@ -4,7 +4,7 @@ export default function Knowledge() {
   return (
     <div className="knowledge-page">
       {/* ===== HERO ===== */}
-      <section className="knowledge-hero grid-bg">
+      <section className="knowledge-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/porch-flat-pack.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Knowledge &amp; Resources</span>
           <h1>Specs, guides and resources for your project</h1>

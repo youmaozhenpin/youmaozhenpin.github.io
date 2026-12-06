@@ -71,7 +71,7 @@ export default function Contact() {
   return (
     <div className="contact-page">
       {/* ===== HERO ===== */}
-      <section className="contact-hero grid-bg">
+      <section className="contact-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/glass-office.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Contact Us</span>
           <h1>Let's build your project.</h1>

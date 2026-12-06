@@ -1,0 +1,45 @@
+.nf-page {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  padding: 160px 0 120px;
+  background: var(--bg-soft);
+}
+
+.nf-inner {
+  max-width: 640px;
+  text-align: center;
+}
+
+.nf-inner h1 {
+  margin: 14px 0 16px;
+  font-size: clamp(26px, 3.4vw, 38px);
+  line-height: 1.2;
+  color: var(--primary);
+}
+
+.nf-inner p {
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.nf-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* 浅色底上的描边按钮要改成深蓝字，否则白字看不见 */
+.nf-actions .btn-outline {
+  color: var(--primary);
+  border-color: rgba(11, 59, 111, 0.28);
+  background: transparent;
+}
+
+.nf-actions .btn-outline:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}

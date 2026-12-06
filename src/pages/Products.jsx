@@ -6,7 +6,7 @@ export default function Products() {
   return (
     <div className="products-page">
       {/* ===== HERO ===== */}
-      <section className="products-hero grid-bg">
+      <section className="products-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/seaside-villas.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Our Products</span>
           <h1>Everything you build, from one source</h1>

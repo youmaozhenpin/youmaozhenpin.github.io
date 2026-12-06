@@ -1,6 +1,7 @@
 import { Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import MusicToggle from './components/MusicToggle';
 import Home from './pages/Home';
 import Products from './pages/Products';
 import ProductDetail from './pages/ProductDetail';
@@ -12,11 +13,19 @@ import MaterialDetail from './pages/MaterialDetail';
 import Industries from './pages/Industries';
 import IndustryDetail from './pages/IndustryDetail';
 import FloorPlans from './pages/FloorPlans';
+import Privacy from './pages/Privacy';
+import NotFound from './pages/NotFound';
+import SeoManager from './seo/SeoManager';
+import Analytics from './components/Analytics';
+import ScrollToTop from './components/ScrollToTop';
 import './App.css';
 
 export default function App() {
   return (
     <div className="app">
+      <SeoManager />
+      <Analytics />
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>
@@ -31,9 +40,13 @@ export default function App() {
           <Route path="/industries/:id" element={<IndustryDetail />} />
           <Route path="/floor-plans" element={<FloorPlans />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />
+
+      <MusicToggle />
 
       {/* Floating WhatsApp CTA */}
       <a

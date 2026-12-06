@@ -45,6 +45,10 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p>© {new Date().getFullYear()} Youmao Zhenpin. All rights reserved.</p>
+          <div className="footer-legal">
+            <Link to="/privacy">Privacy Policy</Link>
+            <Link to="/contact">Contact</Link>
+          </div>
         </div>
       </div>
     </footer>

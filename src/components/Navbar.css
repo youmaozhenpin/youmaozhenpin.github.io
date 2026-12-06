@@ -24,7 +24,7 @@
 }
 
 .topbar-yellow {
-  color: var(--accent);
+  color: var(--accent-bright);
   font-weight: 600;
 }
 
@@ -45,7 +45,7 @@
 
 .navbar-scrolled {
   padding: 14px 0;
-  box-shadow: 0 2px 20px rgba(13, 40, 24, 0.08);
+  box-shadow: 0 2px 20px rgba(11, 59, 111, 0.08);
 }
 
 .navbar-inner {

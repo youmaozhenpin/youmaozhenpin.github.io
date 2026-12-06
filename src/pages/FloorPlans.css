@@ -9,6 +9,10 @@
   text-align: center;
 }
 
+.fp-hero .eyebrow {
+  color: var(--accent-bright);
+}
+
 .fp-title {
   font-size: 3rem;
   font-weight: 800;
@@ -168,7 +172,7 @@
 }
 
 .fp-cta {
-  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-bright) 100%);
+  background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
   color: white;
   padding: 60px 0;
   text-align: center;
@@ -194,7 +198,11 @@
 }
 
 @media (max-width: 768px) {
-  .fp-title {
+  .fp-hero .eyebrow {
+  color: var(--accent-bright);
+}
+
+.fp-title {
     font-size: 2rem;
   }
   .fp-gallery {

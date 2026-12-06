@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom';
 import { products } from '../data/products';
+import HeroBackdrop from '../components/HeroBackdrop';
 import './Home.css';
 
 export default function Home() {
   return (
     <div className="home">
       {/* ===== HERO ===== */}
-      <section className="hero grid-bg">
+      <section className="hero">
+        <HeroBackdrop />
         <div className="container hero-content">
           <span className="hero-badge">CE CERTIFIED · ISO 9001 · FACTORY DIRECT</span>
           <h1>

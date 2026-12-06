@@ -139,7 +139,7 @@
 
 .floorplan-card:hover {
   border-color: var(--primary-light);
-  box-shadow: 0 8px 24px rgba(27, 67, 50, 0.1);
+  box-shadow: 0 8px 24px rgba(11, 59, 111, 0.1);
   transform: translateY(-3px);
 }
 

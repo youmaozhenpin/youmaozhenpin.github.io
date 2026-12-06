@@ -6,7 +6,7 @@ export default function Industries() {
   return (
     <div className="industries-page">
       {/* ===== HERO ===== */}
-      <section className="industries-hero grid-bg">
+      <section className="industries-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/site-dormitory.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Industries We Serve</span>
           <h1>Modular housing built for your industry</h1>

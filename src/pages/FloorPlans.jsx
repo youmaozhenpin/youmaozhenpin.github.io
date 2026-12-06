@@ -35,16 +35,16 @@ const FloorPlans = () => {
   );
 
   const options = [
-    { img: '/options/craft-comparison.png', title: 'Our Craft vs Others', desc: 'Vertical steel frame + cement & wood floor = stronger, lighter, safer' },
-    { img: '/options/terrace-roof.png', title: 'Terrace & Pitched Roof', desc: '1.5M / 2M / 3M terrace options, pitched roof upgrade available' },
-    { img: '/options/lights-sockets.png', title: 'Lights & Sockets', desc: 'LED panel lights, ceiling lamps, full electrical wiring included' },
-    { img: '/options/kitchen-bathroom.png', title: 'Kitchen & Bathroom', desc: 'L-shaped kitchen cabinets, wet/dry separated bathroom included' },
-    { img: '/options/pvc-flooring.png', title: 'PVC Flooring (Standard)', desc: '50+ colors available, no extra charge' },
-    { img: '/options/spc-flooring.png', title: 'SPC Stone Plastic Flooring (Upgrade)', desc: 'Premium waterproof flooring, 8 wood grain colors' },
-    { img: '/options/curtainwall-doors.png', title: 'Glass Curtain Wall & Inner Doors', desc: 'Full glass curtain wall upgrade, aluminum-wood interior doors' },
-    { img: '/options/framework-colors.png', title: 'Steel Frame Colors', desc: 'White / Black / Brown / Gray — no extra charge' },
-    { img: '/options/wallpanel-colors.png', title: 'Wall Panel Colors', desc: 'White / Wood grain / Gray — standard colors included' },
-    { img: '/options/interior-colors.png', title: 'Interior Wall Finishes', desc: 'White / light wood grain standard, SPC carbon crystal board upgrade' },
+    { img: '/img/options/craft-comparison.png', title: 'Our Craft vs Others', desc: 'Vertical steel frame + cement & wood floor = stronger, lighter, safer' },
+    { img: '/img/options/terrace-roof.png', title: 'Terrace & Pitched Roof', desc: '1.5M / 2M / 3M terrace options, pitched roof upgrade available' },
+    { img: '/img/options/lights-sockets.png', title: 'Lights & Sockets', desc: 'LED panel lights, ceiling lamps, full electrical wiring included' },
+    { img: '/img/options/kitchen-bathroom.png', title: 'Kitchen & Bathroom', desc: 'L-shaped kitchen cabinets, wet/dry separated bathroom included' },
+    { img: '/img/options/pvc-flooring.png', title: 'PVC Flooring (Standard)', desc: '50+ colors available, no extra charge' },
+    { img: '/img/options/spc-flooring.png', title: 'SPC Stone Plastic Flooring (Upgrade)', desc: 'Premium waterproof flooring, 8 wood grain colors' },
+    { img: '/img/options/curtainwall-doors.png', title: 'Glass Curtain Wall & Inner Doors', desc: 'Full glass curtain wall upgrade, aluminum-wood interior doors' },
+    { img: '/img/options/framework-colors.png', title: 'Steel Frame Colors', desc: 'White / Black / Brown / Gray — no extra charge' },
+    { img: '/img/options/wallpanel-colors.png', title: 'Wall Panel Colors', desc: 'White / Wood grain / Gray — standard colors included' },
+    { img: '/img/options/interior-colors.png', title: 'Interior Wall Finishes', desc: 'White / light wood grain standard, SPC carbon crystal board upgrade' },
   ];
 
   return (
@@ -61,7 +61,7 @@ const FloorPlans = () => {
       )}
 
       {/* Hero */}
-      <section className="fp-hero">
+      <section className="fp-hero page-hero-photo" style={{ '--hero-img': "url('/img/products/flat-pack-container.jpg')" }}>
         <div className="container">
           <span className="eyebrow">Floor Plans & Full Catalog</span>
           <h1 className="fp-title">Drawings, Layouts & Options</h1>

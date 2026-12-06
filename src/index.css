@@ -1,16 +1,17 @@
-/* ===== YOUMAO ZHENPIN - Global Styles (Forest Green + Warm Amber) ===== */
+/* ===== YOUMAO ZHENPIN - Global Styles (Clean Blue + White) ===== */
 :root {
-  --primary: #1B4332;
-  --primary-deep: #0D2818;
-  --primary-light: #2D6A4F;
-  --accent: #E76F2E;
-  --accent-bright: #F08A4B;
-  --accent-soft: #FDF0E6;
+  --primary: #0B3B6F;
+  --primary-deep: #062A52;
+  --primary-light: #175B96;
+  --accent: #1565D8;
+  --accent-bright: #7FB8F2;
+  --accent-deep: #0C4FAE;
+  --accent-soft: #E9F2FD;
   --white: #FFFFFF;
-  --bg-soft: #F5F4F0;
-  --text: #1F2D27;
-  --text-muted: #5F7068;
-  --border: #E3E1D9;
+  --bg-soft: #F4F8FD;
+  --text: #152A42;
+  --text-muted: #5B6D80;
+  --border: #DFE8F2;
   --font-display: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --font-body: 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --max-width: 1280px;
@@ -113,9 +114,9 @@ h1, h2, h3, h4 {
 }
 
 .btn-primary:hover {
-  background: var(--accent-bright);
+  background: var(--accent-deep);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(231, 111, 46, 0.35);
+  box-shadow: 0 8px 24px rgba(21, 101, 216, 0.32);
 }
 
 .btn-outline {
@@ -144,6 +145,12 @@ section {
 }
 
 /* ===== Grid background (deep green + subtle grid lines) ===== */
+.grid-bg .eyebrow,
+.page-hero-photo .eyebrow {
+  color: #B8D8FA;
+  text-shadow: 0 1px 14px rgba(2, 18, 38, 0.55);
+}
+
 .grid-bg {
   background-color: var(--primary);
   background-image:
@@ -153,3 +160,50 @@ section {
   background-position: center center;
 }
 
+
+
+/* ===== 内页头图：房屋照片 + 蓝色叠层 ===== */
+.page-hero-photo {
+  position: relative;
+  overflow: hidden;
+  background: var(--primary-deep);
+}
+
+.page-hero-photo::before {
+  content: '';
+  position: absolute;
+  inset: -4%;
+  background-image: var(--hero-img, none);
+  background-size: cover;
+  background-position: center;
+  animation: photoDrift 28s ease-in-out infinite alternate;
+}
+
+@keyframes photoDrift {
+  from { transform: scale(1.03) translate3d(0, 0, 0); }
+  to { transform: scale(1.13) translate3d(-1.6%, -1.2%, 0); }
+}
+
+.page-hero-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(4, 26, 52, 0.96) 0%,
+    rgba(6, 40, 78, 0.9) 45%,
+    rgba(11, 59, 111, 0.62) 100%
+  );
+}
+
+.page-hero-photo > .container {
+  position: relative;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-hero-photo::before,
+  .hero-slide.is-active img {
+    animation: none;
+  }
+}

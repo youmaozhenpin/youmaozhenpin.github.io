@@ -29,7 +29,7 @@ export default function MaterialDetail() {
   return (
     <div className="material-detail-page">
       {/* ===== HERO ===== */}
-      <section className="material-hero grid-bg">
+      <section className="material-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/expandable-container.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Building Material</span>
           <h1>{material.name}</h1>

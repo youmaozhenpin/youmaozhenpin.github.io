@@ -7,7 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "prebuild": "node scripts/gen-sitemap.mjs",
+    "serve": "python3 scripts/preview_server.py 5181 dist",
+    "postbuild": "node scripts/copy-404.mjs",
+    "deploy": "node scripts/deploy-github.mjs"
   },
   "dependencies": {
     "pdf-to-img": "^6.3.0",

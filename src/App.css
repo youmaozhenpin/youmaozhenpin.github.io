@@ -22,13 +22,13 @@ main {
   border-radius: 999px;
   font-weight: 700;
   font-size: 15px;
-  box-shadow: 0 8px 24px rgba(231, 111, 46, 0.4);
+  box-shadow: 0 8px 24px rgba(21, 101, 216, 0.4);
   z-index: 999;
   transition: all 0.25s ease;
 }
 
 .floating-cta:hover {
-  background: var(--accent-bright);
+  background: var(--accent-deep);
   transform: translateY(-2px);
 }
 

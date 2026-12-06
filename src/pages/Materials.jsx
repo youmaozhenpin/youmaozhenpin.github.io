@@ -6,7 +6,7 @@ export default function Materials() {
   return (
     <div className="materials-page">
       {/* ===== HERO ===== */}
-      <section className="materials-hero grid-bg">
+      <section className="materials-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/container-office.jpg')" }}>
         <div className="container">
           <span className="hero-badge">Materials &amp; Finishes</span>
           <h1>Any material your project demands</h1>
