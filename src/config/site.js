@@ -1,5 +1,5 @@
 /* 站点基础信息：上线前把 SITE_URL 换成你的正式域名（不带结尾斜杠） */
-export const SITE_URL = 'https://www.youmaozhenpin.com';
+export const SITE_URL = 'https://youmaozhenpin.vercel.app';
 
 export const SITE = {
   name: 'Youmao Zhenpin',

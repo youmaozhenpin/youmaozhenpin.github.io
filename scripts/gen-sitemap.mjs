@@ -6,7 +6,7 @@ import { dirname, resolve } from 'node:path';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 /* 与 src/config/site.js 的 SITE_URL 保持一致 */
-const SITE_URL = 'https://www.youmaozhenpin.com';
+const SITE_URL = 'https://youmaozhenpin.vercel.app';
 
 const readIds = (file) => {
   const source = readFileSync(resolve(root, 'src/data', file), 'utf8');

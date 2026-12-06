@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.youmaozhenpin.com/sitemap.xml
+Sitemap: https://youmaozhenpin.vercel.app/sitemap.xml
