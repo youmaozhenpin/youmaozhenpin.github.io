@@ -7,10 +7,10 @@ const SLIDE_INTERVAL = 7000;
 
 const SLIDES = [
   { src: '/img/products/seaside-villas.jpg', label: 'Seaside Villa Community' },
-  { src: '/img/products/light-steel-villa.jpg', label: 'Light Steel Villa' },
-  { src: '/img/products/double-story-house.jpg', label: 'Double Storey Modular House' },
-  { src: '/img/products/expandable-container.jpg', label: 'Expandable Container House' },
-  { src: '/img/products/glass-office.jpg', label: 'Glass Curtain Wall Office' },
+  { src: '/img/products/light-steel-villa.webp', label: 'Light Steel Villa' },
+  { src: '/img/products/double-story-house.webp', label: 'Double Storey Modular House' },
+  { src: '/img/products/expandable-container.webp', label: 'Expandable Container House' },
+  { src: '/img/products/glass-office.webp', label: 'Glass Curtain Wall Office' },
 ];
 
 export default function HeroBackdrop() {

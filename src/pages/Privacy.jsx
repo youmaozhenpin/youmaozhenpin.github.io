@@ -3,7 +3,7 @@ import './Privacy.css';
 export default function Privacy() {
   return (
     <div className="privacy-page">
-      <section className="privacy-hero page-hero-photo" style={{ '--hero-img': "url('/img/products/glass-office.jpg')" }}>
+      <section className="privacy-hero page-hero-photo" style={{ '--hero-img': "url('/img/products/glass-office.webp')" }}>
         <div className="container">
           <span className="hero-badge">Legal</span>
           <h1>Privacy Policy</h1>

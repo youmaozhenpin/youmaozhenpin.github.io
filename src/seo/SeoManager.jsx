@@ -23,43 +23,43 @@ const STATIC_META = {
     title: 'Floor Plans & Layouts | Modular House Layouts — Youmao Zhenpin',
     description:
       'Standard layouts from a 20ft one-bedroom unit to a 40ft six-bedroom home, plus custom floor plans engineered to your site, climate and occupancy.',
-    image: '/img/products/flat-pack-container.jpg',
+    image: '/img/products/flat-pack-container.webp',
   },
   '/materials': {
     title: 'Materials & Panels | EPS, Rock Wool, Glass Wool — Youmao Zhenpin',
     description:
       'Compare sandwich panel cores, thicknesses and finishes — EPS, rock wool, glass wool, PU — and choose the right envelope for your climate and budget.',
-    image: '/img/products/container-office.jpg',
+    image: '/img/products/container-office.webp',
   },
   '/industries': {
     title: 'Industries Served | Construction, Mining, Hospitality — Youmao Zhenpin',
     description:
       'Modular housing for construction camps, mining and energy sites, resorts, schools, clinics and emergency relief — engineered for demanding environments.',
-    image: '/img/products/site-dormitory.jpg',
+    image: '/img/products/site-dormitory.webp',
   },
   '/about': {
     title: 'About Us | Modular House Manufacturer in Hebei, China — Youmao Zhenpin',
     description:
       '20 years manufacturing prefab and modular houses in Hebei, China. In-house steel frame, sandwich panel and assembly lines, exporting to 50+ countries.',
-    image: '/img/products/light-steel-villa.jpg',
+    image: '/img/products/light-steel-villa.webp',
   },
   '/knowledge': {
     title: 'Knowledge & Resources | Guides, Specs, Loading Data — Youmao Zhenpin',
     description:
       'Technical references from our engineers: specifications, container loading guides, installation manuals and design resources for modular house projects.',
-    image: '/img/products/porch-flat-pack.jpg',
+    image: '/img/products/porch-flat-pack.webp',
   },
   '/contact': {
     title: 'Contact & Free Quote | Youmao Zhenpin Modular Houses',
     description:
       'Send your size, quantity and destination — get a detailed quote with shipping within 48 hours. WhatsApp +86 156 9018 0200, email youmao0903@gmail.com.',
-    image: '/img/products/glass-office.jpg',
+    image: '/img/products/glass-office.webp',
   },
   '/privacy': {
     title: 'Privacy Policy | Youmao Zhenpin',
     description:
       'How Youmao Zhenpin collects, uses and protects the information you share through quotes, forms and analytics on this website.',
-    image: '/img/products/glass-office.jpg',
+    image: '/img/products/glass-office.webp',
   },
 };
 
@@ -97,7 +97,7 @@ function resolveMeta(pathname) {
       return {
         title: `${material.name} | Panel Specs & Applications — Youmao Zhenpin`,
         description: trim(material.description),
-        image: '/img/products/container-office.jpg',
+        image: '/img/products/container-office.webp',
         breadcrumb: [
           { name: 'Home', path: '/' },
           { name: 'Materials', path: '/materials' },
@@ -114,7 +114,7 @@ function resolveMeta(pathname) {
       return {
         title: `${industry.name} Housing Solutions — Youmao Zhenpin`,
         description: trim(industry.overview),
-        image: '/img/products/site-dormitory.jpg',
+        image: '/img/products/site-dormitory.webp',
         breadcrumb: [
           { name: 'Home', path: '/' },
           { name: 'Industries', path: '/industries' },

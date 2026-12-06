@@ -23,7 +23,7 @@ export default function IndustryDetail() {
   return (
     <div className="industry-detail-page">
       {/* ===== HERO ===== */}
-      <section className="industry-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/apple-cabin.jpg')" }}>
+      <section className="industry-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/apple-cabin.webp')" }}>
         <div className="container">
           <span className="hero-badge">{industry.heroTag}</span>
           <h1>{industry.heroTitle}</h1>

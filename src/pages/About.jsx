@@ -4,7 +4,7 @@ export default function About() {
   return (
     <div className="about-page">
       {/* ===== HERO ===== */}
-      <section className="about-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/light-steel-villa.jpg')" }}>
+      <section className="about-hero grid-bg page-hero-photo" style={{ '--hero-img': "url('/img/products/light-steel-villa.webp')" }}>
         <div className="container">
           <span className="hero-badge">MODULAR HOUSING MANUFACTURING</span>
           <h1>
