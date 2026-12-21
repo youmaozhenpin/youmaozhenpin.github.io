@@ -10,7 +10,7 @@ export const SITE = {
   defaultImage: '/img/products/seaside-villas.jpg',
   phone: '+8615690180200',
   phoneDisplay: '+86 156 9018 0200',
-  email: 'youmao0903@gmail.com',
+  email: 'youmaozhenpin@gmail.com',
   address: {
     locality: 'Hengshui',
     region: 'Hebei',

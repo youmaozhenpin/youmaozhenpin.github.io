@@ -52,7 +52,7 @@ const STATIC_META = {
   '/contact': {
     title: 'Contact & Free Quote | Youmao Zhenpin Modular Houses',
     description:
-      'Send your size, quantity and destination — get a detailed quote with shipping within 48 hours. WhatsApp +86 156 9018 0200, email youmao0903@gmail.com.',
+      'Send your size, quantity and destination — get a detailed quote with shipping within 48 hours. WhatsApp +86 156 9018 0200, email youmaozhenpin@gmail.com.',
     image: '/img/products/glass-office.webp',
   },
   '/privacy': {

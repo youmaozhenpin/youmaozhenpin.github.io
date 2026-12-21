@@ -19,7 +19,7 @@ export default function Privacy() {
           <p>
             This website is operated by Hebei Youmao Zhenpin Trading Co., Ltd.
             (&ldquo;Youmao Zhenpin&rdquo;, &ldquo;we&rdquo;), Hengshui, Hebei, China.
-            You can reach us at <a href="mailto:youmao0903@gmail.com">youmao0903@gmail.com</a> or
+            You can reach us at <a href="mailto:youmaozhenpin@gmail.com">youmaozhenpin@gmail.com</a> or
             WhatsApp <a href="https://wa.me/8615690180200" target="_blank" rel="noopener noreferrer">+86 156 9018 0200</a>.
           </p>
 
@@ -63,7 +63,7 @@ export default function Privacy() {
           <h2>7. Your rights</h2>
           <p>
             You may request access to, correction of, or deletion of the information
-            you sent us by emailing <a href="mailto:youmao0903@gmail.com">youmao0903@gmail.com</a>.
+            you sent us by emailing <a href="mailto:youmaozhenpin@gmail.com">youmaozhenpin@gmail.com</a>.
             We respond within 30 days.
           </p>
 

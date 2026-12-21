@@ -38,7 +38,7 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Contact</h4>
             <a href="https://wa.me/8615690180200" target="_blank" rel="noopener noreferrer">WhatsApp: +86 15690180200</a>
-            <a href="mailto:youmao0903@gmail.com">Email: youmao0903@gmail.com</a>
+            <a href="mailto:youmaozhenpin@gmail.com">Email: youmaozhenpin@gmail.com</a>
             <p>Hengshui, Hebei, China</p>
           </div>
         </div>
