@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import './Contact.css';
 
-// Web3Forms access key —— 从 web3forms.com 用 youmaozhenpin@gmail.com 领取后替换下面这串。
+// Web3Forms access key（账号 youmaozhenpin@gmail.com，表单提交直接进这个邮箱）。
 // 密钥可以公开放在前端，Web3Forms 官方允许。
-const ACCESS_KEY = '36ef4048-eaa6-4cce-915f-4c3eb587cfcd';
+const ACCESS_KEY = '335b0941-6122-444a-bdd6-ae30a923f5a4';
 const FORM_ENDPOINT = 'https://api.web3forms.com/submit';
 
 const PRODUCT_OPTIONS = [
